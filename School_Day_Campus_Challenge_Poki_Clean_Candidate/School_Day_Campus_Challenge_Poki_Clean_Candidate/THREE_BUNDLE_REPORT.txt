@@ -1,0 +1,15 @@
+THREE.JS LOCAL BUNDLE — FINAL CHECK
+===================================
+- Local runtime file: assets/three.min.js
+- Runtime revision read by Node.js: r128
+- Required APIs checked: WebGLRenderer, Scene, PerspectiveCamera
+- Three.js license notice included: THREE_LICENSE.txt
+- The candidate HTML loads Three.js from the local assets path.
+- The official Poki SDK remains the only remote script.
+
+The uploaded ZIP contained the bundled r128 runtime, but did not contain the
+original npm .tgz archive. Therefore this audit independently confirms the
+runtime revision and required APIs, but does not claim to re-verify the npm
+tarball SHA-512 integrity value.
+
+This is a local technical candidate, not Poki approval.
